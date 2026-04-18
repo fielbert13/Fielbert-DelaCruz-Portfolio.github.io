@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio Website</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="header">
+      <a href="index.html" class="logo">
+        Fielbert <span>Dela Cruz</span>
+      </a>
+        <i class="bx bx-menu"" id="menu-icon"></i>
+
+        <nav class="nav-bar">
+          <a href="index.html">Home</a>
+          <a href="#About">About</a>
+          <a href="index.html#services">Services</a>
+          <a href="project.html">Project</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+
+        <button class="gradient-btn"> Contact Me</button>
+
+    </header>
+
+    <div class="about" id="about">
+      <div class="about-img" id="img">
+        <img src="images/me.jpg">
+      </div>
+
+      <div class="about-content">
+        <h2>About <span>Me</span></h2>
+        <p>I am a second-year Bachelor of Science in Information Technology
+           student at Pamantasan ng Lungsod ng Valenzuela, <br>passionate about 
+           learning and improving my skills in technology. I am focused on <br>
+           building a strong foundation in IT while gaining practical experience<br> 
+           that will help me grow into a future professional in the field.
+        </p>
+        <a href="#" class="btn""">Read More</a>
+      </div>
+
+    
+
+    </div>
+
+    <!-- DEMO REEL SECTION -->
+<section class="demo-reel-section" id="demo">
+
+  <h2 class="demo-title">Demo <span>Reel</span></h2>
+
+  <div class="demo-container">
+    
+    <video controls>
+      <source src="images/demoreel.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+
+  </div>
+
+</section>
+
+<!-- ======================
+ACHIEVEMENTS SECTION
+====================== -->
+<section class="achievements" id="achievements">
+
+  <h2 class="ach-title">My <span>Achievements</span></h2>
+
+  <div class="carousel">
+
+  <button class="prev">&#10094;</button>
+
+  <div class="carousel-track">
+
+    <!-- CARD 1 -->
+    <div class="achievement-card">
+      <div class="card-content">
+        <div class="card-image">
+          <img src="images/cisco.png" alt="cisco">
+        </div>
+
+        <div class="card-text">
+          <h3>Networking Essentials & Topology Design</h3>
+          <p>
+            Certified in configuring complex network topologies using Cisco Packet Tracer.
+          </p>
+          <a href="https://www.credly.com/badges/2469a008-937d-4f08-bc28-7d5c689a1a0b/public_url" class="see-more">See More</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="achievement-card">
+      <div class="card-content">
+        <div class="card-image">
+          <img src="images/sql.png" alt="sql">
+        </div>
+
+        <div class="card-text">
+          <h3>CodeSignal General Coding</h3>
+          <p>
+            Achieved a high score in algorithmic problem solving.
+          </p>
+           <a href="https://codesignal.com/learn/profile/cmky4vitz0045jr049zlnriqb" class="see-more">See More</a>
+
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <button class="next">&#10095;</button>
+
+</div>
+
+</section>
+<footer class="footer">
+      <div class="social-icon">
+      <a href="https://github.com/fielbert13"><i class="bx bxl-github"></i></a>
+      <a href="www.linkedin.com/in/fielbert-dela-cruz"><i class="bx bxl-linkedin-square"></i></a>
+      <a href="https://www.instagram.com/f13lbert"><i class="bx bxl-instagram-alt"></i></a>
+      <a href="https://www.facebook.com/people/Fielbert-Dela-Cruz/pfbid02jMtNb3hpJ4T9uwTEFGSqQhCbWjSdfY2c9QHYovsoL1nrPxcNNSE9cm9bGN1TkpGul/"><i class="bx bxl-facebook"></i></a>
+    </div>
+
+    <ul class="list">
+      <li>
+        <a href="#">FAQ</a>
+      </li>
+      <li>
+        <a href="index.html#services">Services</a>
+      </li>
+      <li>
+        <a href="about.html">About Me</a>
+      </li>
+      <li>
+        <a href="project.html">Projects</a>
+      </li>
+      <li>
+        <a href="contact.html">Contact</a>
+      </li>
+    </ul>
+    <p class="copyright">
+      © Fielbert Dela Cruz | All Rights Reserve
+    </p>
+    </footer>
+    <div class="music-player">
+  <audio id="bg-music"></audio>
+
+  <div class="music-controls">
+    <button id="prev-btn"><i class="bx bx-skip-previous"></i></button>
+    <button id="play-btn"><i class="bx bx-play"></i></button>
+    <button id="next-btn"><i class="bx bx-skip-next"></i></button>
+  </div>
+
+  <div class="music-details">
+    <span id="song-title">🎵 No song</span>
+    <input type="range" id="volume-slider" min="0" max="1" step="0.01">
+  </div>
+</div>
+    <script src="script.js"></script>
+
+    
+  </body>
+</html>

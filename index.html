@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio Website</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="header">
+      <a href="#home" class="logo">
+        Fielbert <span>Dela Cruz</span>
+      </a>
+        <i class="bx bx-menu"" id="menu-icon"></i>
+
+        <nav class="nav-bar">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="#services">Services</a>
+          <a href="project.html">Project</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+
+        <button class="gradient-btn"> Contact Me</button>
+
+    </header>
+    <section class="home" id="home">
+
+  <!-- LEFT SIDE (TEXT) -->
+  <div class="home-content">
+    <h1>Hi, It's <span>Fielbert</span></h1>
+
+    <h3>I'm a <span>Aspiring IT Professional</span></h3>
+
+    <p>
+      A second-year college student aspiring to be a professional is building
+      skills and knowledge while becoming more focused on career goals.
+      Gaining experience, improving confidence, and preparing for success.
+    </p>
+
+    <!-- SOCIAL ICONS -->
+    <div class="social-icon">
+      <a href="https://github.com/fielbert13"><i class="bx bxl-github"></i></a>
+      <a href="www.linkedin.com/in/fielbert-dela-cruz"><i class="bx bxl-linkedin-square"></i></a>
+      <a href="https://www.instagram.com/f13lbert"><i class="bx bxl-instagram-alt"></i></a>
+      <a href="https://www.facebook.com/people/Fielbert-Dela-Cruz/pfbid02jMtNb3hpJ4T9uwTEFGSqQhCbWjSdfY2c9QHYovsoL1nrPxcNNSE9cm9bGN1TkpGul/"><i class="bx bxl-facebook"></i></a>
+    </div>
+
+    <!-- BUTTONS -->
+    <div class="btn-group">
+      <a href="#" class="btn">Let's Build Together</a>
+      <a href="#contact" class="btn">Contact</a>
+    </div>
+  </div>
+
+  <!-- RIGHT SIDE (IMAGE) -->
+  <div class="home-img">
+    <img src="images/meme.jpg" alt="Fielbert">
+  </div>
+
+</section>
+
+<section class="services" id="services">
+  <h2 class="heading">Services</h2>
+
+  <div class="services-container">
+
+    <div class="service-box">
+      <div class="service-info">
+        <i class="bx bx-palette"></i>
+        <h4>Graphic Design</h4>
+        <p>
+          We offer creative and professional graphic design services that help bring your ideas to life,
+          including logos, posters, social media graphics, and branding materials tailored to your needs.
+        </p>
+      </div>
+    </div>
+
+    <div class="service-box">
+      <div class="service-info">
+       <i class="bx bx-code-alt"></i>
+        <h4>Web Development</h4>
+        <p>
+          We build responsive and modern websites using clean code and best practices to ensure performance,
+          usability, and great user experience.
+        </p>
+      </div>
+    </div>
+
+    <div class="service-box">
+      <div class="service-info">
+       <i class="bx bx-code-curly"></i>
+        <h4>System Development</h4>
+        <p>
+         A basic system developed to apply foundational programming and design skills, focusing on functionality,
+          user experience, and practical problem-solving.
+        </p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<footer class="footer">
+      <div class="social-icon">
+      <a href="https://github.com/fielbert13"><i class="bx bxl-github"></i></a>
+      <a href="www.linkedin.com/in/fielbert-dela-cruz"><i class="bx bxl-linkedin-square"></i></a>
+      <a href="https://www.instagram.com/f13lbert"><i class="bx bxl-instagram-alt"></i></a>
+      <a href="https://www.facebook.com/people/Fielbert-Dela-Cruz/pfbid02jMtNb3hpJ4T9uwTEFGSqQhCbWjSdfY2c9QHYovsoL1nrPxcNNSE9cm9bGN1TkpGul/"><i class="bx bxl-facebook"></i></a>
+    </div>
+
+    <ul class="list">
+      <li>
+        <a href="#">FAQ</a>
+      </li>
+      <li>
+        <a href="index.html#services">Services</a>
+      </li>
+      <li>
+        <a href="about.html">About Me</a>
+      </li>
+      <li>
+        <a href="project.html">Projects</a>
+      </li>
+      <li>
+        <a href="contact.html">Contact</a>
+      </li>
+    </ul>
+    <p class="copyright">
+      © Fielbert Dela Cruz | All Rights Reserve
+    </p>
+    </footer>
+  <div class="music-player">
+  <audio id="bg-music"></audio>
+
+  <div class="music-controls">
+    <button id="prev-btn"><i class="bx bx-skip-previous"></i></button>
+    <button id="play-btn"><i class="bx bx-play"></i></button>
+    <button id="next-btn"><i class="bx bx-skip-next"></i></button>
+  </div>
+
+  <div class="music-details">
+    <span id="song-title">🎵 No song</span>
+    <input type="range" id="volume-slider" min="0" max="1" step="0.01">
+  </div>
+
+  <button id="minimize-btn" class="mini-btn">
+    <i class="bx bx-minus"></i>
+  </button>
+</div>
+
+<div id="mini-player" class="mini-player">
+  <i class="bx bx-music"></i>
+  <span>Playing...</span>
+</div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
